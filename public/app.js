@@ -82,6 +82,7 @@
   function renderData() {
     $("rowCount").textContent = data.rows.length + " rows and " + data.header.length + " columns";
     $("nSample").textContent = CFG.sampleRows;
+    $("modelName").textContent = CFG.modelLabel;
     let h = "<tr><th>Column</th><th>Looks like</th><th>Blank</th><th>Distinct</th><th>Common values</th></tr>";
     for (const c of profile) {
       h += "<tr><td>" + esc(c.name) + "</td><td" + (c.type === "mostly numbers" ? " class='warn'" : "") + ">" + c.type + "</td><td" +
