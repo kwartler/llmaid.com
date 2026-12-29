@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!-- AI assisted with Claude -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>llmaid.com: let an AI suggest data cleaning steps, then decide | A project by Ted Kwartler</title>
+  <meta name="description" content="Profile a messy CSV in your browser, ask an AI model for data cleaning steps with base R code, accept or reject each one with a reason, and download the R script.">
+  <meta name="author" content="Ted Kwartler">
+  <link rel="canonical" href="https://llmaid.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="llmaid.com">
+  <meta property="og:title" content="llmaid.com: AI data cleaning, with you in charge">
+  <meta property="og:description" content="An AI suggests cleaning steps in base R. You accept or reject each one and download the script.">
+  <meta property="og:url" content="https://llmaid.com/">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="dmb-theme.css">
+  <link rel="stylesheet" href="app.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://llmaid.com/#app",
+        "name": "llmaid.com",
+        "url": "https://llmaid.com/",
+        "description": "Profile a messy CSV in your browser, ask an AI model for data cleaning steps with base R code, accept or reject each one with a reason, and download the R script.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any (web browser)",
+        "isAccessibleForFree": true,
+        "dateModified": "2026-12-29",
+        "teaches": ["Data cleaning", "Reviewing AI suggestions", "Base R"],
+        "author": { "@id": "https://tedkwartler.com/#ted" },
+        "creator": { "@id": "https://tedkwartler.com/#ted" }
+      },
+      { "@type": "Person", "@id": "https://tedkwartler.com/#ted", "name": "Ted Kwartler", "url": "https://tedkwartler.com/" },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Does the AI see my whole dataset?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. The file is read in your browser. Only a column profile and a few sample rows are sent to the model, which keeps private data private and keeps the request small and cheap." } },
+          { "@type": "Question", "name": "Can I trust AI data cleaning suggestions?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Not blindly. Models often suggest steps that look reasonable but lose data, such as dropping every row with a missing value, or misread formats such as day and month order in dates. Each step needs a human decision and a reason." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="dmb-header">
+    <div class="dmb-header-inner">
+      <div class="dmb-header-row">
+        <div>
+          <p class="kicker">AI data cleaning</p>
+          <h1><span class="grad">llmaid.com</span></h1>
+        </div>
+        <button class="dmb-btn dmb-btn-ghost" id="reset" type="button">Clear and start over</button>
+      </div>
+      <p class="dmb-tagline">The AI suggests data cleaning steps. You decide which ones are right.</p>
+      <p class="dmb-byline">A project by <a href="https://tedkwartler.com/" target="_blank" rel="noopener">Ted Kwartler</a></p>
+    </div>
+  </header>
+
+  <main class="dmb-main">
+    <section class="dmb-card">
+      <p class="kicker">01 connect</p>
+      <div id="dmb-access"></div>
+    </section>
+
+    <section class="dmb-card">
+      <p class="kicker">02 the data</p>
+      <p class="lead">Online orders from a home goods retailer, <span id="rowCount">...</span>. It has the problems real exports have. The profile below is computed in your browser.</p>
+      <div class="table-wrap"><table class="dmb-table" id="profile"></table></div>
+      <details class="peek">
+        <summary>See the first rows</summary>
+        <div class="table-wrap"><table class="dmb-table small" id="sample"></table></div>
+      </details>
+    </section>
+
+    <section class="dmb-card">
+      <p class="kicker">03 ask for cleaning steps</p>
+      <p class="lead">Only the profile and <span id="nSample">5</span> sample rows are sent to the model, never the whole file.</p>
+      <details class="peek">
+        <summary>See exactly what the model receives</summary>
+        <pre id="promptPreview" class="pre"></pre>
+      </details>
+      <button class="dmb-btn dmb-btn-wide" id="ask" type="button">Ask for cleaning steps</button>
+      <p id="askStatus" class="dmb-status"></p>
+      <p id="askErr" class="dmb-error" role="alert"></p>
+    </section>
+
+    <section class="dmb-card" id="reviewCard" hidden>
+      <p class="kicker">04 accept or reject each step</p>
+      <p class="lead">Check each suggestion against the data. Some are wrong or lose information. Give a one line reason either way.</p>
+      <div id="steps"></div>
+    </section>
+
+    <section class="dmb-card" id="scriptCard" hidden>
+      <p class="kicker">05 your R script</p>
+      <p class="lead">Your accepted steps, in order. Download it and run it in RStudio.</p>
+      <pre id="script" class="pre code"></pre>
+      <button class="dmb-btn dmb-btn-ghost" id="downloadR" type="button">Download clean_orders.R</button>
+    </section>
+
+    <section class="dmb-card" id="submitCard" hidden>
+      <p class="kicker">06 submit</p>
+      <label for="reflection">Reflection: which suggestion was most wrong, and how did you know?</label>
+      <textarea id="reflection" rows="4"></textarea>
+      <div class="dmb-access-row" style="margin-top:14px">
+        <button class="dmb-btn" id="export" type="button">Download my submission</button>
+      </div>
+      <p class="dmb-status">Upload the file to Canvas exactly as downloaded. Editing it is an academic integrity violation.</p>
+    </section>
+
+    <section class="dmb-card dmb-about">
+      <p class="kicker">about</p>
+      <h2>About llmaid.com</h2>
+      <p>llmaid.com puts a large language model to work on one of the least glamorous and most important parts of analytics: cleaning data. It profiles a messy file in your browser, shows the model a summary of each column and a handful of rows, and asks for a list of cleaning steps written in base R. Then the analyst takes over. Every step is accepted or rejected with a reason, and only the accepted steps become the final script.</p>
+      <p>The point is judgment. Models are quick to suggest fixes, and many are right, but some quietly lose data or guess wrong about what a value means. Deciding which is which, and saying why, is the skill that makes AI assistance safe to use on real business data. Because only a profile and a few rows leave the browser, the same approach keeps sensitive data private and the request small.</p>
+      <h2>FAQ</h2>
+      <details><summary>Does the AI see my whole dataset?</summary><p>No. The file is read in your browser. Only a column profile and a few sample rows are sent to the model, which keeps private data private and keeps the request small and cheap.</p></details>
+      <details><summary>Can I trust AI data cleaning suggestions?</summary><p>Not blindly. Models often suggest steps that look reasonable but lose data, such as dropping every row with a missing value, or misread formats such as day and month order in dates. Each step needs a human decision and a reason.</p></details>
+      <details><summary>Why base R?</summary><p>Base R runs anywhere R is installed with no extra packages, and it keeps every step explicit, which makes AI-written code easier to read and check.</p></details>
+    </section>
+  </main>
+
+  <footer class="dmb-footer">
+    <span>This project is created by <a href="https://tedkwartler.com/" target="_blank" rel="noopener">Tedkwartler.com</a></span>
+    <span>&copy; <span id="dmb-year">2027</span> Ted Kwartler</span>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="dmb-kit.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

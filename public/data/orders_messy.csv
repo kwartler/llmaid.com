@@ -1,0 +1,295 @@
+order_id,order_date,customer_id,customer_email,state,product_category,unit_price,quantity,discount,order_total,shipping_days,returned
+50046,2026-04-28,1144,alex.chen77@example.com,NY,Lighting,128.18,1,0.15,10.90,10,N
+50206,2026-12-15,1033,morgan.kim63@example.com,VT,lighting,143.36,1,0.15,121.86,10,N
+50037,2026-11-13,1023,TAYLOR.SILVA53@EXAMPLE.COM,CT,Decor,117.76,2,0,235.52,5,0
+50152,2026-11-01,1026,jamie.smith56@example.com,CT,Decor,96.32,1,0,9.63,7,no
+50228,2026-05-24,1111,quinn.kim44@example.com,RI,Decor,110.49,one,20,88.39,5,N
+50240,2026-04-20,1175,rowan.smith11@example.com,NH,Furniture,1387.18,1,0,1387.18,3,no
+50011,2026-08-02,1042,riley.murphy72@example.com,RI,Décor,$57.26,one,0,57.26,8,
+50082,,1108,sam.rossi41@example.com,RI,Furniture,1024.32,1,0.1,921.89,7,FALSE
+50238,2026-05-06,1086,riley.cohen19@example.com,MA,Outdoor,629.33,4,0,2517.32,7,0
+50201,03/28/2026,1110,drew.nguyen43@example.com,MA,Lighting,184.21,3,15%,469.74,5,N
+50055,2026-04-11,1060,morgan.chen90@example.com,New York,Kitchen,$216.19,1,0,216.19,5,no
+50166,2026-05-07,1153,ALEX.BROWN86@EXAMPLE.COM,MA,Lighting,239.63,4,0,958.52,2,N
+50084,2026-03-07,1156,,MA,Decor,$115.47,2,0.1,207.85,8,N
+50114,2026-08-27,1087,parker.cohen20@example.com,MA,Furniture,782.64,4,0,3130.56,6,no
+50250,2026-09-22,1079,alex.cohen12@example.com,N.H.,Decor,131.69,1,0,131.69,2,0
+50216,2026-01-01,1055,,NY,Decor,$136.36,1,0.15,115.91,7,no
+50167,28-Feb-2026,1094,avery.patel27@example.com,NH,Lighting,158.72,2,0,317.44,4,N
+50067,2026-06-12,1140,ALEX.KIM73@EXAMPLE.COM,NH,Kitchen,50.87,1,20,40.70,8,N
+50182,10/26/2026,1172,avery.chen8@example.com,NY,Kitchen,"205,79",2,0,411.58,4,N
+50234,2026-10-14,1109,rowan.silva42@example.com,MA,Furniture,584.64,1,0,584.64,4,0
+50187,2026-03-12,1121,  jordan.patel54@example.com ,Conn,Kitchen,121.26,4,0,485.04,3,Y
+50214,12/22/2026,1004,morgan.murphy34@example.com,RI,furniture,735.40,1,0,735.40,5,yes
+50150,2026-11-07,1062,emerson.smith92@example.com,RI,Decor,103.48,3,0,310.44,2,N
+50261,2026-10-18,1116,jamie.silva49@example.com,New York,decor,117.24,two,0,234.48,4,no
+50199,2026-08-11,1178,reese.kim14@example.com,NY,Furnture,"$1,131.41",1,0,1131.41,6,no
+50072,12/10/2026,1008,rowan.kim38@example.com,NH,lighting,131.01,2,0,262.02,2,N
+50163,12/21/2026,1058,quinn.garcia88@example.com,NH,Decor,$41.74,1,0,417.40,7,N
+50200,04/15/2026,1003,PARKER.LOPEZ33@EXAMPLE.COM,NH,Kitchen,86.08,1,0.1,77.47,10,no
+50161,,1153,jordan.garcia86@example.com,RI,Decor,53.03,4,0,212.12,3,FALSE
+50233,2026-01-15,1125,emerson.silva58@example.com,VT,Decor,100.19,2,0,200.38,4,no
+50064,2026-03-01,1146,taylor.silva79@example.com,CT,Outdoor,444.78,2,0.2,711.65,7,N
+50194,2026-08-17,1157,quinn.brown90@example.com,RI,Lighting,$101.77,1,20,81.42,6,N
+50173,2026-11-17,1078,alex.nguyen11@example.com,NH,lighting,195.68,2,15,332.66,3,0
+50094,2026-09-02,1136,,CT,Kitchen,$144.22,1,0,144.22,5,0
+50139,6-Sep-2026,1099,quinn.rossi32@example.com,NH,Furniture,432.53,3,0,1297.59,4,Y
+50195,2026-12-01,1176,morgan.lopez12@example.com,New York,Kitchen,$115.59,2,10%,208.06,5,N
+50231,2026-05-23,1016,MORGAN.BROWN46@EXAMPLE.COM,RI,Decor,81.13,4,0,324.52,2,no
+50126,02/22/2026,1121,jamie.lopez54@example.com,Conn,Outdoor,460.57,2,0,921.14,6,Y
+50129,2026-11-27,1149,parker.patel82@example.com,New York,Lightng,187.70,4,0.15,638.18,5,0
+50196,2026-05-16,1054,reese.murphy84@example.com,MA ,Furniture,862.97,1,15%,733.52,3,N
+50140,2026-02-26,1093,ROWAN.CHEN26@EXAMPLE.COM,RI,Furniture,363.60,2,0,727.20,,FALSE
+50159,2026-08-28,1079,morgan.cohen12@example.com,CT,Lightng,149.92,2,0,299.84,3,N
+50027,05/28/2026,1097,  alex.nguyen30@example.com ,CT,Out door,287.93,2,0.1,518.27,8,0
+50282,05/03/2026,1075,quinn.patel8@example.com,VT,Lightng,265.83,1,10,239.25,10,N
+50260,08/03/2026,1107,sam.silva40@example.com,NY,Furniture,"$1,374.00",3,0,4122.00,4,N
+50184,2026-07-15,1017,alex.murphy47@example.com,CT,Lighting,271.25,4,0,1085.00,,N
+50174,2026-10-04,1134,jordan.rossi67@example.com,RI,Furnture,1217.95,2,0.2,1948.72,4,Y
+50123,2026-07-05,1089,casey.patel22@example.com,VT,Furnture,871.58,1,0.1,784.42,5,N
+50029,2026-01-27,1034,casey.lopez64@example.com,Conn,Outdoor,666.51,3,0.1,1799.58,7,0
+50278,2026-04-20,1038,jamie.silva68@example.com,,outdoor,298.32,2,20,477.31,4,0
+50241,,1023,  jamie.patel53@example.com ,VT,Kitchen,"185,97",1,0.2,148.78,8,0
+50039,6-Dec-2026,1025,PARKER.GARCIA55@EXAMPLE.COM,New York,Furniture,333.92,1,0,333.92,999,FALSE
+50088,2026-11-11,1158,jordan.garcia91@example.com,VT,Outdoor,373.06,1,0,373.06,3,N
+50070,2026-05-05,1031,riley.kim61@example.com,VT,Kitchen,170.22,2,0,340.44,3,N
+50236,2026-09-14,1168,avery.lopez4@example.com,N.H.,Decor,10.45,1,0,10.45,2,FALSE
+50059,2026-06-06,1017,parker.nguyen47@example.com,NY,Furnture,"1316,34",3,0.15,3356.67,2,FALSE
+50134,2026-01-21,1020,quinn.garcia50@example.com,ny,Furniture,1226.11,2,20,1961.78,4,no
+50264,2026-09-09,1044,casey.kim74@example.com,RI,Lighting,139.00,1,0,139.00,10,
+50235,2026-03-09,1118,jamie.silva51@example.com,RI,Outdoor,801.92,-2,0,1603.84,3,0
+50076,09/14/2026,1023,drew.garcia53@example.com,NY,Decor,38.12,2,0,76.24,6,no
+50162,09/15/2026,1044,jordan.brown74@example.com,VT,Decor,125.39,2,10,225.70,,N
+50220,01/15/2026,1105,riley.brown38@example.com,RI,Decor,51.56,1,0.15,43.83,5,no
+50280,04/25/2026,1121,alex.rossi54@example.com,NY,decor,38.32,3,0.1,103.46,7,N
+50096,2026-12-23,1103,  alex.nguyen36@example.com ,CT,Outdoor,175.21,1,0,175.21,10,
+50042,2026-01-15,1139,casey.patel72@example.com,RI,outdoor,289.15,1,15%,245.78,8,FALSE
+50106,03/19/2026,1057,alex.rossi87@example.com,MA ,Outdoor,456.41,4,15,1551.79,3,N
+50101,02/08/2026,1107,drew.cohen40@example.com,Mass.,Kitchen,66.77,2,0,133.54,7,yes
+50225,,1001,rowan.silva31@example.com,NY,Lighting,30.70,two,0,61.40,,N
+50017,2026-01-14,1095,riley.murphy28@example.com,VT,Decor,101.25,-2,0.2,162.00,7,N
+50020,07/08/2026,1007,  casey.smith37@example.com ,MA,Decor,36.03,1,20%,28.82,3,N
+50040,01/22/2026,1025,parker.brown55@example.com,N.H.,Outdoor,626.95,2,0.2,1003.12,8,FALSE
+50160,2026-07-08,1118,emerson.nguyen51@example.com,RI,Furniture,949.82,2,15%,1614.69,,FALSE
+50151,2026-01-22,1101,riley.kim34@example.com,CT,Furniture,777.33,2,15,1321.46,5,N
+50010,2026-01-02,1043,reese.cohen73@example.com,RI,Lighting,201.64,1,20,161.31,7,Y
+50060,01/20/2026,1035,rowan.silva65@example.com,NY,Decor,23.20,1,0.1,20.88,3,N
+50080,2026-11-17,1134,,NH,Furniture,251.16,4,0.1,904.18,7,N
+50191,05/13/2026,1136,casey.garcia69@example.com,NH,Furnture,303.88,-1,20,243.10,4,N
+50069,1-Jun-2026,1060,morgan.garcia90@example.com,CT,Kitchen,119.85,1,0.2,95.88,5,N
+50063,2026-09-25,1151,drew.patel84@example.com,N.H.,Furnture,$652.99,1,0,652.99,5,N
+50169,2026-12-14,1046,reese.patel76@example.com,massachusetts,furniture,600.80,2,0.15,102.14,3,N
+50262,,1052,avery.cohen82@example.com,NH,decor,105.94,3,0.1,286.04,2,
+50284,2026-08-10,1010,taylor.rossi40@example.com,CT,Lighting,"112,95",2,10,203.31,7,N
+50207,2026-03-27,1160,sam.garcia93@example.com,RI,Décor,137.84,1,0.2,110.27,999,yes
+50186,11/11/2026,1102,alex.silva35@example.com,MA,Outdoor,95.33,2,10,171.59,,0
+50018,2026-03-19,1171,alex.kim7@example.com,Mass.,Furniture,190.20,1,10%,171.18,8,N
+50122,2026-01-27,1031,rowan.garcia61@example.com,VT,Lighting,72.45,1,0.15,61.58,5,no
+50006,2026-04-27,1057,  morgan.brown87@example.com ,,kitchen,$120.64,1,10,108.58,4,N
+50121,03/27/2026,1107,riley.cohen40@example.com,VT,FURNITURE,933.54,1,0.1,840.19,8,no
+50251,9-Nov-2026,1123,PARKER.CHEN56@EXAMPLE.COM,MA ,Kitchen,47.56,1,0,47.56,5,Y
+50001,2026-02-15,1167,casey.brown3@example.com,New York,Out door,124.36,2,0.2,198.98,4,0
+50052,05/12/2026,1177,alex.chen13@example.com,MA,Furniture,865.82,1,15%,735.95,7,N
+50112,04/23/2026,1029,quinn.patel59@example.com,RI,Kitchen,66.95,4,0,267.80,5,FALSE
+50253,2026-06-05,1117,emerson.cohen50@example.com,RI,Kitchen,161.52,1,20%,129.22,3,N
+50190,2026-04-11,1126,alex.patel59@example.com,VT,Outdoor,812.79,2,0,1625.58,10,N
+50007,2026-02-20,1085,rowan.brown18@example.com,NY,Kitchen,158.88,1,0,158.88,4,N
+50258,2026-11-02,1055,rowan.patel85@example.com,MA,Kitchen,$183.78,1,20,147.02,8,Y
+50254,04/28/2026,1067,  drew.garcia0@example.com ,RI,Lighting,227.59,1,15,193.45,4,1
+50120,09/23/2026,1054,taylor.nguyen84@example.com,MA,Kitchen,189.25,1,0,189.25,2,FALSE
+50087,2026-02-17,1136,morgan.cohen69@example.com,NH,Outdoor,632.35,1,0,632.35,8,N
+50247,04/28/2026,1039,alex.cohen69@example.com,VT,Outdoor,94.32,4,0,377.28,5,0
+50177,05/03/2026,1067,jordan.murphy0@example.com,CT,decor,$27.07,2,0,54.14,8,no
+50217,14-May-2026,1148,alex.murphy81@example.com,NH,Outdoor,567.26,2,0,1134.52,2,no
+50237,2026-01-08,1008,casey.silva38@example.com,VT,Furniture,488.48,1,0,488.48,8,N
+50267,2026-12-05,1156,jamie.silva89@example.com,CT,kitchen,"75,79",3,10%,204.63,6,yes
+50058,2026-10-19,1030,SAM.NGUYEN60@EXAMPLE.COM,MA,Décor,36.45,4,20,116.64,6,FALSE
+50111,05/14/2026,1153,avery.patel86@example.com,,Outdoor,167.72,1,0.15,142.56,7,N
+50053,09/11/2026,1130,rowan.nguyen63@example.com,NH,Kitchen,81.46,2,0,162.92,3,FALSE
+50030,07/10/2026,1025,alex.lopez55@example.com,RI,Outdoor,141.83,2,15,2411.10,3,N
+50087,2026-02-17,1136,morgan.cohen69@example.com,NH,Outdoor,632.35,1,0,632.35,8,N
+50285,2026-06-08,1139,,NY,Outdoor,$773.62,4,0.15,2630.31,999,N
+50116,2026-10-18,1111,  riley.chen44@example.com ,NY,FURNITURE,710.97,4,0,2843.88,6,0
+50015,,1103,riley.brown36@example.com,CT,Lightng,134.64,1,0,134.64,10,N
+50157,07/22/2026,1014,quinn.patel44@example.com,NH,Kitchen,112.19,1,0.2,89.75,4,0
+50050,9-Oct-2026,1110,RILEY.PATEL43@EXAMPLE.COM,VT,FURNITURE,668.83,2,0,1337.66,10,FALSE
+50093,23-Aug-2026,1015,parker.smith45@example.com,NH,Lighting,277.82,2,10,500.08,,N
+50179,6-Feb-2026,1088,casey.kim21@example.com,RI,Outdoor,636.80,3,0.15,1623.84,2,no
+50115,25-Nov-2026,1005,quinn.nguyen35@example.com,NY,Furniture,"861,24",1,0,861.24,2,FALSE
+50146,2026-12-10,1148,reese.chen81@example.com,N.H.,Furniture,794.47,1,15,675.30,5,0
+50089,01/25/2026,1162,  quinn.lopez95@example.com ,MA,Kitchen,137.70,4,0.15,468.18,5,0
+50051,2026-07-16,1158,riley.nguyen91@example.com,VT,Outdoor,"466,44",4,0,1865.76,8,N
+50013,20-Oct-2026,1000,parker.murphy30@example.com,NY,Furniture,292.93,4,0,1171.72,5,
+50016,2026-10-19,1126,rowan.silva59@example.com,RI,Kitchen,214.91,2,0,429.82,8,N
+50081,06/07/2026,1025,alex.lopez55@example.com,NH,Furniture,1192.32,2,20%,1907.71,7,N
+50209,2026-04-12,1014,jordan.smith44@example.com,MA,Furniture,741.82,3,0,2225.46,6,Y
+50079,03/08/2026,1154,casey.nguyen87@example.com,NY,Lighting,$34.17,-1,0.15,29.04,4,N
+50041,2026-06-11,1001,parker.cohen31@example.com,VT,Outdoor,873.42,1,0.15,742.41,8,N
+50269,2026-12-06,1044,riley.cohen74@example.com,RI,Décor,43.55,1,0,43.55,4,yes
+50005,9-Jul-2026,1061,emerson.silva91@example.com,,Lighting,204.69,1,15%,173.99,10,no
+50137,2026-06-20,1105,rowan.murphy38@example.com,NH,Decor,29.10,1,0.1,26.19,6,N
+50208,2026-08-26,1117,reese.smith50@example.com,CT,Decor,29.83,1,10%,26.85,2,Y
+50252,2026-11-03,1152,  emerson.patel85@example.com ,RI,Lighting,261.41,1,0.2,209.13,7,no
+50164,2026-04-24,1015,avery.garcia45@example.com,MA,outdoor,495.74,1,0,495.74,5,
+50133,2026-04-03,1136,jamie.rossi69@example.com,MA,Kitchen,102.88,1,0.1,92.59,3,
+50075,,1025,reese.kim55@example.com,New York,Decor,100.66,1,0.2,805.30,7,no
+50165,09/24/2026,1087,morgan.garcia20@example.com,MA,Furniture,385.80,2,0,771.60,5,N
+50025,2026-06-09,1057,reese.brown87@example.com,CT,Lighting,131.43,1,15%,111.72,6,no
+50259,08/18/2026,1159,taylor.rossi92@example.com,New York,Lighting,$162.64,1,10%,146.38,2,no
+50246,,1122,parker.murphy55@example.com,CT,Furniture,1011.11,4,20,3235.55,4,N
+50132,06/06/2026,1052,jordan.smith82@example.com,NY,Lighting,$182.71,1,0,182.71,7,N
+50211,09/07/2026,1103,PARKER.LOPEZ36@EXAMPLE.COM,MA,Out door,489.57,3,20,1174.97,4,0
+50024,2026-04-27,1062,drew.silva92@example.com,Conn,decor,116.36,1,0.15,98.91,3,N
+50078,2026-03-27,1109,  jordan.brown42@example.com ,,Furniture,892.25,2,0,1784.50,10,N
+50149,2026-03-18,1115,taylor.smith48@example.com,New York,Lighting,278.31,3,0,834.93,8,N
+50189,2026-04-18,1110,alex.silva43@example.com,RI,Outdoor,484.26,2,0,968.52,5,N
+50180,2026-01-11,1046,jamie.cohen76@example.com,NH,Furniture,1342.05,1,15,1140.74,2,FALSE
+50074,09/20/2026,1141,alex.nguyen74@example.com,Conn,FURNITURE,"1333,10",1,0,1333.10,,N
+50283,2026-09-22,1105,DREW.KIM38@EXAMPLE.COM,VT,Lighting,186.15,3,0,558.45,5,N
+50276,2026-12-26,1177,riley.smith13@example.com,NH,Kitchen,104.89,1,0,104.89,7,N
+50148,2026-02-26,1010,jamie.cohen40@example.com,CT,Decor,31.78,1,0.2,25.42,8,N
+50145,2026-10-23,1088,reese.brown21@example.com,MA,Lighting,43.62,4,20,139.58,8,no
+50047,,1018,emerson.nguyen48@example.com,NH,Decor,$137.51,1,0.15,116.88,3,0
+50036,09/04/2026,1092,casey.patel25@example.com,Conn,Lighting,249.80,1,0,249.80,5,N
+50044,2026-03-11,1029,rowan.cohen59@example.com,RI,Furniture,"$1,378.48",3,0,413.54,3,0
+50205,2026-03-15,1028,sam.rossi58@example.com,CT,Decor,"145,38",3,0,436.14,4,N
+50154,2026-03-17,1150,jamie.kim83@example.com,Conn,Kitchen,149.69,1,0,149.69,6,TRUE
+50021,11-Aug-2026,1088,quinn.kim21@example.com,NH,Outdoor,314.94,1,0,314.94,5,N
+50272,,1074,taylor.chen7@example.com,CT,Lighting,231.72,4,0.1,834.19,10,N
+50138,11/12/2026,1068,,MA,furniture,238.04,4,0,952.16,3,N
+50248,10/26/2026,1047,morgan.rossi77@example.com,VT,Decor,120.36,-1,0.1,108.32,3,N
+50091,2026-03-15,1012,emerson.brown42@example.com,N.H.,lighting,$107.67,4,0.2,344.54,999,N
+50104,2026-08-16,1005,avery.patel35@example.com,RI,outdoor,241.91,1,10,217.72,3,
+50023,2026-09-22,1104,drew.murphy37@example.com,CT,Lighting,52.87,-1,0.2,42.30,3,no
+50118,9-May-2026,1149,,N.H.,Decor,41.75,1,0,41.75,3,FALSE
+50103,2026-11-10,1076,casey.brown9@example.com,NY,Decor,10.77,2,0,21.54,10,FALSE
+50005,9-Jul-2026,1061,emerson.silva91@example.com,,Lighting,204.69,1,15%,173.99,10,no
+50144,2026-09-26,1035,morgan.cohen65@example.com,CT,Lighting,296.55,4,0,1186.20,3,FALSE
+50279,2026-12-27,1094,  riley.silva27@example.com ,,Kitchen,120.84,1,0.1,108.76,10,no
+50281,2026-09-03,1162,alex.rossi95@example.com,CT,Decor,92.67,2,0.2,148.27,2,
+50210,2026-11-17,1025,morgan.rossi55@example.com,MA ,Outdoor,"174,62",2,0,349.24,8,N
+50155,2026-04-23,1055,parker.smith85@example.com,CT,Furnture,334.25,1,10%,300.82,10,N
+50125,2026-01-19,1107,rowan.smith40@example.com,NH,Furniture,$411.76,1,0.1,370.58,5,no
+50105,2026-02-15,1034,drew.chen64@example.com,RI,lighting,123.33,-4,0,493.32,8,0
+50086,2026-05-25,1124,rowan.nguyen57@example.com,MA ,Furniture,$934.22,1,0.2,747.38,3,N
+50136,07/28/2026,1054,emerson.nguyen84@example.com,,Lighting,186.72,4,0,746.88,3,N
+50221,2026-11-24,1160,parker.nguyen93@example.com,VT,Lighting,"286,70",1,0,286.70,6,no
+50202,2026-07-28,1098,jordan.lopez31@example.com,MA ,Kitchen,$219.64,3,0,65.89,3,Y
+50109,2026-01-18,1062,jamie.patel92@example.com,RI,Lightng,67.63,1,15,57.49,5,FALSE
+50256,2026-09-28,1014,emerson.patel44@example.com,,Decor,55.51,2,0,111.02,5,N
+50065,2026-09-08,1062,morgan.patel92@example.com,CT,Lightng,258.56,-3,0,775.68,5,0
+50038,01/10/2026,1056,alex.rossi86@example.com,NY,Outdoor,150.05,2,20,2400.80,4,N
+50193,2026-01-21,1131,ALEX.KIM64@EXAMPLE.COM,ny,Lighting,172.56,1,0,172.56,2,0
+50022,2026-11-11,1076,quinn.patel9@example.com,MA,Outdoor,$258.78,2,0.2,414.05,5,no
+50110,12-Jan-2026,1163,reese.nguyen96@example.com,,lighting,$30.68,1,0,30.68,3,no
+50131,10/06/2026,1022,rowan.brown52@example.com,CT,Kitchen,110.93,1,0,110.93,999,N
+50117,2026-12-25,1156,jamie.rossi89@example.com,,FURNITURE,1257.42,1,0,1257.42,5,FALSE
+50113,25-Nov-2026,1060,parker.kim90@example.com,N.H.,Furniture,478.61,1,0.15,406.82,7,0
+50128,2026-09-17,1151,morgan.chen84@example.com,VT,Lighting,89.59,1,0,89.59,5,no
+50232,06/24/2026,1051,morgan.brown81@example.com,NH,Decor,64.23,1,0.2,51.38,3,Y
+50185,2026-07-22,1021,reese.patel51@example.com,massachusetts,Outdoor,163.70,4,0,654.80,4,FALSE
+50004,2026-07-15,1122,morgan.patel55@example.com,CT,Kitchen,53.35,1,0,53.35,5,FALSE
+50035,2026-03-12,1049,quinn.brown79@example.com,NY,outdoor,337.22,-4,0.1,1213.99,3,N
+50073,,1025,jamie.silva55@example.com,VT,Kitchen,84.95,1,0,8.50,5,N
+50054,2026-04-14,1070,avery.brown3@example.com,N.H.,Decor,105.53,2,0.2,168.85,2,FALSE
+50268,2026-08-18,1146,drew.silva79@example.com,VT,outdoor,537.89,1,0.2,430.31,8,0
+50243,19-May-2026,1076,  jordan.silva9@example.com ,MA,Lighting,75.96,1,0,75.96,3,N
+50071,2026-05-08,1093,avery.rossi26@example.com,New York,Lighting,258.88,2,0.15,440.10,3,0
+50172,2026-01-24,1137,  drew.nguyen70@example.com ,CT,Out door,318.79,1,0.2,255.03,2,N
+50218,2026-08-18,1062,,NY,Outdoor,293.86,3,0,881.58,4,yes
+50062,2026-02-02,1013,  morgan.rossi43@example.com ,RI,Lighting,88.74,1,0.15,75.43,3,N
+50263,18-Aug-2026,1163,taylor.lopez96@example.com,VT,Lighting,$129.34,2,0,258.68,5,FALSE
+50212,2026-04-13,1097,jordan.brown30@example.com,N.H.,Furniture,1273.12,1,0,1273.12,8,0
+50076,09/14/2026,1023,drew.garcia53@example.com,NY,Decor,38.12,2,0,76.24,6,no
+50029,2026-01-27,1034,casey.lopez64@example.com,Conn,Outdoor,666.51,3,0.1,1799.58,7,0
+50203,12/05/2026,1025,jamie.kim55@example.com,RI,Furniture,1151.13,3,20,2762.71,8,N
+50130,10-Sep-2026,1067,jamie.chen0@example.com,RI,Outdoor,538.98,4,0.2,1724.74,3,0
+50226,07/09/2026,1089,avery.garcia22@example.com,NH,Furniture,1067.86,one,0.15,907.68,3,N
+50204,2026-04-10,1114,drew.garcia47@example.com,Conn,kitchen,218.89,2,0,437.78,3,N
+50048,2026-01-16,1007,quinn.patel37@example.com,VT,Lighting,269.59,1,0.15,229.15,8,N
+50257,2026-04-08,1068,drew.silva1@example.com,MA ,Decor,89.23,4,0.2,285.54,8,N
+50215,2026-02-14,1072,taylor.chen5@example.com,CT,Outdoor,569.99,2,0,1139.98,7,0
+50181,2026-03-21,1096,reese.patel29@example.com,MA,Kitchen,198.67,3,0.15,506.61,3,N
+50102,24-Feb-2026,1006,jamie.lopez36@example.com,RI,Kitchen,13.43,2,0,26.86,10,FALSE
+50127,2026-05-18,1162,reese.brown95@example.com,VT,Outdoor,359.35,3,10,970.25,5,no
+50095,23-Jan-2026,1106,jamie.rossi39@example.com,VT,Furniture,322.81,1,0,322.81,8,N
+50119,2026-04-21,1002,casey.brown32@example.com,,Decor,13.95,2,0,27.90,10,no
+50245,2026-01-12,1099,avery.silva32@example.com,CT,Kitchen,97.74,2,0,195.48,8,Y
+50124,2026-09-17,1024,morgan.lopez54@example.com,massachusetts,Lighting,216.47,4,10%,779.29,2,N
+50244,2026-07-03,1030,  jordan.patel60@example.com ,NH,Kitchen,161.08,1,0,161.08,5,no
+50061,2026-06-11,1178,emerson.lopez14@example.com,VT,Décor,$102.05,2,0.1,183.69,4,N
+50099,2026-11-13,1009,jordan.smith39@example.com,MA,decor,$19.33,1,0,19.33,2,no
+50222,10/22/2026,1004,jordan.kim34@example.com,Conn,kitchen,130.83,1,0,130.83,7,N
+50277,25-Jul-2026,1130,reese.lopez63@example.com,CT,Décor,106.56,2,0,213.12,999,no
+50158,05/07/2026,1176,avery.cohen12@example.com,MA,kitchen,188.67,1,15,160.37,5,N
+50085,2026-06-15,1042,rowan.nguyen72@example.com,MA,Lighting,260.18,1,0,260.18,10,N
+50108,01/05/2026,1092,,VT,Lighting,173.75,4,0,695.00,7,N
+50156,2026-05-07,1091,,NY,Outdoor,687.19,1,0.15,584.11,999,N
+50012,,1077,avery.cohen10@example.com,N.H.,decor,86.78,3,0.1,234.31,3,no
+50219,04/16/2026,1146,AVERY.LOPEZ79@EXAMPLE.COM,VT,Kitchen,128.40,1,0,128.40,2,no
+50249,2026-01-21,1034,,NH,lighting,207.93,2,0,415.86,10,N
+50009,03/13/2026,1145,morgan.chen78@example.com,MA,Lighting,$77.52,1,15,65.89,7,0
+50171,2026-08-01,1133,sam.rossi66@example.com,CT,Decor,38.83,1,0.1,34.95,,N
+50224,12-Mar-2026,1132,rowan.kim65@example.com,CT,Kitchen,128.63,2,0.15,218.67,5,0
+50271,2026-04-25,1106,quinn.silva39@example.com,CT,lighting,90.54,1,0,9.05,10,N
+50098,2026-08-22,1135,rowan.chen68@example.com,VT,Lightng,179.55,2,0,359.10,7,Y
+50230,03/22/2026,1059,EMERSON.BROWN89@EXAMPLE.COM,VT,Lighting,188.03,1,0,188.03,2,0
+50270,2026-03-01,1066,casey.smith96@example.com,NH,Decor,17.71,1,0,177.10,8,N
+50067,2026-06-12,1140,ALEX.KIM73@EXAMPLE.COM,NH,Kitchen,50.87,1,20,40.70,8,N
+50056,09/02/2026,1143,drew.silva76@example.com,NY,Decor,37.96,2,0,75.92,10,N
+50002,2026-07-15,1119,casey.rossi52@example.com,RI,Lighting,42.01,1,10%,37.81,3,1
+50072,12/10/2026,1008,rowan.kim38@example.com,NH,lighting,131.01,2,0,262.02,2,N
+50198,2026-06-21,1107,emerson.smith40@example.com,NY,Décor,84.32,2,15,143.34,3,N
+50014,08/06/2026,1176,reese.chen12@example.com,NY,Kitchen,195.90,3,0,587.70,8,no
+50168,2026-04-11,1037,quinn.kim67@example.com,NY,Lighting,151.57,4,0.2,485.02,8,N
+50034,2026-06-06,1174,taylor.rossi10@example.com,CT,Lighting,131.20,2,0.1,236.16,5,FALSE
+50141,10/01/2026,1038,sam.kim68@example.com,MA,Lighting,$178.92,1,0.2,143.14,10,N
+50197,2026-01-03,1014,avery.lopez44@example.com,CT,Decor,136.84,1,0.1,123.16,10,no
+50107,2026-01-08,1156,jordan.brown89@example.com,RI,Kitchen,216.63,4,0,866.52,10,N
+50242,2026-06-01,1143,jordan.murphy76@example.com,massachusetts,Decor,124.08,4,0,496.32,5,0
+50265,12-Mar-2026,1067,  quinn.chen0@example.com ,RI,Lighting,$77.01,2,0,154.02,6,0
+50049,06/26/2026,1132,emerson.silva65@example.com,RI,Kitchen,197.81,4,0,791.24,6,no
+50142,2026-07-26,1140,drew.patel73@example.com,NY,Lighting,"112,79",4,20,360.93,5,no
+50218,2026-08-18,1062,,NY,Outdoor,293.86,3,0,881.58,4,yes
+50066,03/07/2026,1100,  reese.garcia33@example.com ,NY,Kitchen,171.04,1,0.15,145.38,2,
+50176,2026-05-16,1095,reese.chen28@example.com,NH,kitchen,$91.65,1,0,91.65,6,N
+50192,2026-01-18,1104,MORGAN.CHEN37@EXAMPLE.COM,VT,Kitchen,"98,59",2,0,197.18,8,N
+50188,2026-06-04,1137,PARKER.COHEN70@EXAMPLE.COM,NH,Furnture,1216.37,1,0.15,1033.91,7,N
+50170,2026-06-06,1035,EMERSON.NGUYEN65@EXAMPLE.COM,CT,Decor,52.56,1,15%,44.68,6,no
+50147,2026-07-13,1144,,RI,Lighting,67.70,1,0,67.70,10,N
+50229,2026-10-11,1170,alex.garcia6@example.com,MA,decor,110.48,1,0,110.48,2,N
+50135,08/25/2026,1168,  quinn.patel4@example.com ,ny,Lighting,299.87,1,15%,254.89,8,N
+50008,2026-12-17,1019,riley.patel49@example.com,RI,Decor,33.87,1,0.15,28.79,3,no
+50255,10/20/2026,1091,reese.rossi24@example.com,NY,Furniture,147.35,1,0,147.35,7,0
+50090,22-Sep-2026,1110,parker.lopez43@example.com,RI,Out door,662.29,1,0,662.29,8,N
+50033,2026-10-13,1149,,NY,Outdoor,540.77,2,0,1081.54,4,Y
+50016,2026-10-19,1126,rowan.silva59@example.com,RI,Kitchen,214.91,2,0,429.82,8,N
+50175,08/04/2026,1029,parker.patel59@example.com,VT,Furniture,1173.40,1,0,1173.40,2,N
+50045,2026-08-09,1148,riley.patel81@example.com,CT,lighting,258.17,1,0,258.17,5,no
+50153,11/13/2026,1167,rowan.chen3@example.com,NH,Outdoor,"540,30",1,0.1,486.27,7,N
+50043,9-Apr-2026,1102,taylor.garcia35@example.com,RI,Lighting,"108,99",3,0,326.97,6,N
+50273,2026-06-02,1079,taylor.cohen12@example.com,RI,Lighting,62.44,2,0,124.88,4,N
+50092,2026-11-01,1040,avery.murphy70@example.com,VT,Decor,$69.92,1,0,699.20,7,Y
+50143,07/27/2026,1096,quinn.lopez29@example.com,NY,Lightng,244.19,3,0,732.57,8,N
+50227,11/12/2026,1038,jordan.lopez68@example.com,NH,Out door,479.75,3,0,1439.25,8,N
+50223,08/03/2026,1125,alex.nguyen58@example.com,MA,Lighting,298.69,2,0,597.38,7,Y
+50032,11/11/2026,1041,riley.chen71@example.com,MA,Lightng,237.56,3,0,712.68,6,N
+50239,10/12/2026,1082,quinn.murphy15@example.com,NH,Furniture,482.70,1,0,482.70,10,N
+50274,02/19/2026,1037,reese.brown67@example.com,VT,Outdoor,554.33,1,0,554.33,3,FALSE
+50028,04/01/2026,1049,morgan.garcia79@example.com,NH,furniture,$271.04,2,0,542.08,8,N
+50077,2026-12-27,1146,rowan.patel79@example.com,NH,Decor,36.21,1,0.1,32.59,5,N
+50275,11/10/2026,1005,drew.nguyen35@example.com,MA,Kitchen,198.03,1,0,198.03,5,N
+50247,04/28/2026,1039,alex.cohen69@example.com,VT,Outdoor,94.32,4,0,377.28,5,0
+50083,2026-02-08,1091,rowan.patel24@example.com,VT,Lighting,77.55,1,0,77.55,,N
+50031,2026-01-13,1001,avery.lopez31@example.com,VT,Decor,138.46,2,0,276.92,8,yes
+50266,2026-10-06,1134,taylor.smith67@example.com,RI,Kitchen,110.46,1,0,110.46,8,0
+50183,03/08/2026,1001,riley.silva31@example.com,RI,kitchen,42.57,2,10,76.63,3,N
+50019,2026-05-03,1121,jamie.patel54@example.com,CT,Kitchen,162.47,1,0,162.47,3,no
+50100,2026-11-25,1037,emerson.nguyen67@example.com,VT,Outdoor,897.24,-3,0,2691.72,2,0
+50057,18-Jan-2026,1060,drew.garcia90@example.com,MA,Lighting,184.53,2,0.2,295.25,5,N
+50213,2026-05-20,1156,alex.smith89@example.com,NH,Kitchen,$20.58,3,0,61.74,10,N
+50097,11/02/2026,1021,quinn.rossi51@example.com,NH,decor,107.95,4,0.1,388.62,3,N
+50178,2026-08-08,1102,jordan.nguyen35@example.com,CT,Furniture,443.94,1,0,443.94,5,no
+50003,2026-12-25,1017,jamie.patel47@example.com,MA,Kitchen,137.33,1,0,137.33,8,N
+50026,2026-03-19,1147,sam.cohen80@example.com,,Outdoor,679.42,2,10%,1222.96,10,N
+50068,2026-03-03,1073,,NH,Outdoor,625.32,1,0.15,531.52,5,N
