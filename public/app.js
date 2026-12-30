@@ -231,7 +231,10 @@
     const missing = [];
     if (undecided) missing.push(undecided + " steps need Accept or Reject");
     if (noReason) missing.push(noReason + " steps need a reason");
-    if (app.reflection.trim().length < 40) missing.push("the reflection needs your nrow() result and an answer");
+    // Reflection: at least three sentences (3+ words each, ending in . ! or ?) and a number (the nrow() result).
+    const sentences = app.reflection.split(/[.!?]+(?:\s|$)/).filter(x => x.trim().split(/\s+/).length >= 3);
+    if (sentences.length < 3) missing.push("write a longer reflection (at least three sentences)");
+    if (!/\d/.test(app.reflection)) missing.push("include your nrow() result as a number in the reflection");
     if (missing.length) { $("exportErr").textContent = "Before you download: " + missing.join(", ") + "."; return; }
     await DMB.exportBundle({
       fileTag: sc.id,
