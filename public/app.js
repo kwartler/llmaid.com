@@ -12,6 +12,7 @@
     "as a data frame named " + frame + " with read.csv(..., stringsAsFactors = FALSE). Propose 6 to 10 cleaning steps, one focused " +
     "change per step, in the order they should run. Write base R only: no tidyverse or other packages. In any function use an " +
     "explicit return() and an explicit else block, and loop with 1:nrow(x) or 1:length(x), never seq_along() or seq_len(). " +
+    "The readers are new to R: put each statement on its own line (use \\n in the JSON string), never join statements with semicolons. " +
     "Each step's code must run after the previous steps and update " + frame + ". Return only a JSON array and no other text. " +
     "Each item has: title (short), why (one sentence citing what you saw in the profile), r_code (string).";
 
@@ -119,13 +120,27 @@
   }
 
   // ---------- ask the model ----------
+  // Put each R statement on its own line if the model joined them with semicolons.
+  function oneStatementPerLine(code) {
+    let out = "", q = "";
+    for (let i = 0; i < code.length; i++) {
+      const c = code[i];
+      if (q) { out += c; if (c === "\\") { out += code[++i] || ""; } else if (c === q) q = ""; }
+      else if (c === '"' || c === "'" || c === "`") { q = c; out += c; }
+      else if (c === "#") { const e = code.indexOf("\n", i); const end = e < 0 ? code.length : e; out += code.slice(i, end); i = end - 1; }
+      else if (c === ";") { out += "\n"; while (code[i + 1] === " ") i++; }
+      else out += c;
+    }
+    return out.trim();
+  }
+
   function parseSteps(text) {
     let t = String(text || "").replace(/```(json)?/gi, "");
     const a = t.indexOf("["), b = t.lastIndexOf("]");
     if (a < 0 || b <= a) throw new Error("The model did not return a list of steps. Try again.");
     const arr = JSON.parse(t.slice(a, b + 1));
     return arr.filter(x => x && x.r_code).map((x, i) => ({
-      n: i + 1, title: String(x.title || "Step " + (i + 1)), why: String(x.why || ""), code: String(x.r_code),
+      n: i + 1, title: String(x.title || "Step " + (i + 1)), why: String(x.why || ""), code: oneStatementPerLine(String(x.r_code)),
       decision: "", reason: ""
     }));
   }
