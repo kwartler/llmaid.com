@@ -23,3 +23,6 @@ details.peek summary { cursor: pointer; color: var(--lime); font-size: 14px; }
 .choice button.on.acc { background: var(--lime); color: #0a0c08; border-color: var(--lime); }
 .choice button.on.rej { background: var(--danger); color: #160606; border-color: var(--danger); }
 .choice input { flex: 1 1 300px; font-size: 14px; }
+.dmb-field { margin-bottom: 14px; max-width: 420px; }
+.dmb-field label { display: block; margin-bottom: 6px; }
+.dmb-field select { width: 100%; }

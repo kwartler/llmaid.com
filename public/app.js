@@ -6,23 +6,43 @@
   "use strict";
 
   const CFG = window.LLMAID_CONFIG;
-  const STATE_KEY = "llmaid_state_v1";
-  const SYSTEM_PROMPT =
+  const STATE_KEY = "llmaid_state_v2";
+  const systemPrompt = (frame) =>
     "You are a careful data analyst. You will see a column profile and a few sample rows from a CSV that was read into R " +
-    "as a data frame named orders with read.csv(..., stringsAsFactors = FALSE). Propose 6 to 10 cleaning steps, one focused " +
+    "as a data frame named " + frame + " with read.csv(..., stringsAsFactors = FALSE). Propose 6 to 10 cleaning steps, one focused " +
     "change per step, in the order they should run. Write base R only: no tidyverse or other packages. In any function use an " +
     "explicit return() and an explicit else block, and loop with 1:nrow(x) or 1:length(x), never seq_along() or seq_len(). " +
-    "Each step's code must run after the previous steps and update orders. Return only a JSON array and no other text. " +
+    "Each step's code must run after the previous steps and update " + frame + ". Return only a JSON array and no other text. " +
     "Each item has: title (short), why (one sentence citing what you saw in the profile), r_code (string).";
 
   const $ = (id) => document.getElementById(id);
   let data = { header: [], rows: [] };
   let profile = [];
-  let app = fresh();
+  let store = freshStore();
+  let sc = CFG.scenarios[0];   // current scenario config
+  let app = store.work[sc.id]; // current scenario work
 
-  function fresh() { return { steps: [], reflection: "" }; }
-  function save() { try { localStorage.setItem(STATE_KEY, JSON.stringify(app)); } catch (e) { /* ignore */ } }
-  function load() { try { const r = localStorage.getItem(STATE_KEY); if (r) app = Object.assign(fresh(), JSON.parse(r)); } catch (e) { app = fresh(); } }
+  function freshWork() { return { steps: [], reflection: "", raw: "" }; }
+  function freshStore() {
+    const w = {};
+    CFG.scenarios.forEach(x => { w[x.id] = freshWork(); });
+    return { current: CFG.scenarios[0].id, work: w };
+  }
+  function save() { try { localStorage.setItem(STATE_KEY, JSON.stringify(store)); } catch (e) { /* ignore */ } }
+  function load() {
+    try {
+      const r = localStorage.getItem(STATE_KEY);
+      if (r) { const o = JSON.parse(r); store = freshStore(); store.current = o.current || store.current; Object.assign(store.work, o.work || {}); }
+    } catch (e) { store = freshStore(); }
+  }
+  function useScenario(id) {
+    sc = CFG.scenarios.find(x => x.id === id) || CFG.scenarios[0];
+    store.current = sc.id;
+    app = store.work[sc.id];
+    save();
+  }
+  function publicUrl() { return CFG.siteUrl + sc.file; }
+  function scriptName() { return "clean_" + sc.frame + ".R"; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
   // ---------- CSV and profile ----------
@@ -80,7 +100,10 @@
   }
 
   function renderData() {
+    $("intro").textContent = sc.intro;
     $("rowCount").textContent = data.rows.length + " rows and " + data.header.length + " columns";
+    $("dataLink").href = sc.file;
+    $("dataLink").setAttribute("download", sc.file.split("/").pop());
     $("nSample").textContent = CFG.sampleRows;
     $("modelName").textContent = CFG.modelLabel;
     let h = "<tr><th>Column</th><th>Looks like</th><th>Blank</th><th>Distinct</th><th>Common values</th></tr>";
@@ -92,7 +115,7 @@
     $("profile").innerHTML = h + "<tr><td colspan='5' class='vals'>Exact duplicate rows: " + profile.dups + "</td></tr>";
     $("sample").innerHTML = "<tr>" + data.header.map(x => "<th>" + esc(x) + "</th>").join("") + "</tr>" +
       data.rows.slice(0, CFG.sampleRows).map(r => "<tr>" + r.map(v => "<td>" + esc(v) + "</td>").join("") + "</tr>").join("");
-    $("promptPreview").textContent = "SYSTEM PROMPT\n" + SYSTEM_PROMPT + "\n\nUSER MESSAGE\n" + profileText();
+    $("promptPreview").textContent = "SYSTEM PROMPT\n" + systemPrompt(sc.frame) + "\n\nUSER MESSAGE\n" + profileText();
   }
 
   // ---------- ask the model ----------
@@ -115,12 +138,12 @@
     try {
       const r = await DMB.chat({
         model: CFG.model,
-        messages: [{ role: "system", content: SYSTEM_PROMPT }, { role: "user", content: profileText() }],
-        max_tokens: 8000, stream: true, label: "cleaning steps",
+        messages: [{ role: "system", content: systemPrompt(sc.frame) }, { role: "user", content: profileText() }],
+        max_tokens: 8000, stream: true, label: "cleaning steps: " + sc.id,
         onDelta: () => { $("askStatus").textContent = "Writing steps..."; }
       });
       app.steps = parseSteps(r.text);
-      DMB.addArtifact("model_raw_reply", r.text);
+      app.raw = r.text;
       $("askStatus").textContent = app.steps.length + " steps suggested.";
       save();
       render();
@@ -153,10 +176,10 @@
     const acc = app.steps.filter(s => s.decision === "accept");
     const rej = app.steps.filter(s => s.decision === "reject");
     const out = [
-      "# Clean the course orders data",
+      "# Clean the course data: " + sc.label,
       "# Steps suggested by " + CFG.model + " on llmaid.com, accepted or rejected by me.",
       "",
-      'orders <- read.csv("' + CFG.publicDataUrl + '", stringsAsFactors = FALSE)',
+      sc.frame + ' <- read.csv("' + publicUrl() + '", stringsAsFactors = FALSE)',
       ""
     ];
     for (const s of acc) {
@@ -167,7 +190,7 @@
       for (const s of rej) out.push("# Step " + s.n + ": " + s.title + ". My reason: " + (s.reason || "(none given)"));
       out.push("");
     }
-    out.push("str(orders)", "summary(orders)");
+    out.push("nrow(" + sc.frame + ")", "str(" + sc.frame + ")", "summary(" + sc.frame + ")");
     return out.join("\n");
   }
 
@@ -187,15 +210,22 @@
   // ---------- export ----------
   async function doExport() {
     app.reflection = $("reflection").value; save();
+    $("exportErr").textContent = "";
     const undecided = app.steps.filter(s => !s.decision).length;
     const noReason = app.steps.filter(s => s.decision && !s.reason.trim()).length;
-    if ((undecided || noReason) && !(await DMB.confirmModal("Download anyway?",
-      (undecided ? undecided + " steps have no decision. " : "") + (noReason ? noReason + " decisions have no reason." : ""), "Download"))) return;
+    const missing = [];
+    if (undecided) missing.push(undecided + " steps need Accept or Reject");
+    if (noReason) missing.push(noReason + " steps need a reason");
+    if (app.reflection.trim().length < 40) missing.push("the reflection needs your nrow() result and an answer");
+    if (missing.length) { $("exportErr").textContent = "Before you download: " + missing.join(", ") + "."; return; }
     await DMB.exportBundle({
+      fileTag: sc.id,
       reflection: app.reflection,
       artifacts: {
-        dataset: CFG.publicDataUrl,
+        scenario: sc.id,
+        dataset: publicUrl(),
         model: CFG.model,
+        model_raw_reply: app.raw,
         what_the_model_saw: profileText(),
         steps: app.steps.map(s => ({ n: s.n, title: s.title, why: s.why, r_code: s.code, decision: s.decision || null, reason: s.reason })),
         r_script: scriptText()
@@ -205,16 +235,24 @@
 
   function wire() {
     $("ask").addEventListener("click", ask);
-    $("downloadR").addEventListener("click", () => DMB.download("clean_orders.R", scriptText(), "text/plain"));
+    $("downloadR").addEventListener("click", () => DMB.download(scriptName(), scriptText(), "text/plain"));
+    $("scenario").innerHTML = CFG.scenarios.map(x => '<option value="' + x.id + '">' + esc(x.label) + "</option>").join("");
+    $("scenario").addEventListener("change", async () => {
+      useScenario($("scenario").value);
+      $("askStatus").textContent = ""; $("askErr").textContent = ""; $("exportErr").textContent = "";
+      await loadData();
+      render();
+    });
     $("reflection").addEventListener("input", () => { app.reflection = $("reflection").value; save(); });
     $("export").addEventListener("click", doExport);
     $("reset").addEventListener("click", async () => {
-      const ok = await DMB.confirmModal("Clear and start over?", "This clears the suggested steps, your decisions and session cost from this browser. Download your submission first if you need it. Your access code stays saved.", "Clear everything");
+      const ok = await DMB.confirmModal("Clear and start over?", "This clears the suggested steps, decisions and reflections for both scenarios, and the session cost, from this browser. Download your submissions first if you need them. Your access code stays saved.", "Clear everything");
       if (!ok) return;
       try { localStorage.removeItem(STATE_KEY); } catch (e) { /* ignore */ }
       DMB.newSession();
-      app = fresh();
-      $("askStatus").textContent = ""; $("askErr").textContent = "";
+      store = freshStore();
+      useScenario(sc.id);
+      $("askStatus").textContent = ""; $("askErr").textContent = ""; $("exportErr").textContent = "";
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
@@ -224,15 +262,21 @@
     DMB.init({ appId: CFG.appId, assignmentId: CFG.assignmentId, appVersion: CFG.appVersion, apiBase: CFG.apiBase });
     load();
     wire();
+    useScenario(store.current);
+    $("scenario").value = sc.id;
+    await loadData();
+    render();
+  }
+
+  async function loadData() {
     try {
-      const res = await fetch(CFG.dataUrl);
+      const res = await fetch(sc.file);
       data = parseCSV(await res.text());
       buildProfile();
       renderData();
     } catch (e) {
       $("askErr").textContent = "Could not load the course data. Reload the page.";
     }
-    render();
   }
 
   start();

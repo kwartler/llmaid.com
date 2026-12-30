@@ -71,7 +71,11 @@
 
     <section class="dmb-card">
       <p class="kicker">02 the data</p>
-      <p class="lead">Online orders from a home goods retailer, <span id="rowCount">...</span>. It has the problems real exports have. The profile below is computed in your browser. <a href="data/orders_messy.csv" download="orders_messy.csv">Download</a></p>
+      <div class="dmb-field">
+        <label for="scenario">Scenario (submit one file for each)</label>
+        <select id="scenario"></select>
+      </div>
+      <p class="lead"><span id="intro"></span> <span id="rowCount">...</span>. It has the problems real exports have. The profile below is computed in your browser. <a id="dataLink" href="#" download>Download</a></p>
       <div class="table-wrap"><table class="dmb-table" id="profile"></table></div>
       <details class="peek">
         <summary>See the first rows</summary>
@@ -101,16 +105,18 @@
       <p class="kicker">05 your R script</p>
       <p class="lead">Your accepted steps, in order. Download it and run it in RStudio.</p>
       <pre id="script" class="pre code"></pre>
-      <button class="dmb-btn dmb-btn-ghost" id="downloadR" type="button">Download clean_orders.R</button>
+      <button class="dmb-btn dmb-btn-ghost" id="downloadR" type="button">Download the R script</button>
     </section>
 
     <section class="dmb-card" id="submitCard" hidden>
       <p class="kicker">06 submit</p>
-      <label for="reflection">Reflection: which suggestion was most wrong, and how did you know?</label>
+      <p class="lead">Run your script in RStudio first.</p>
+      <label for="reflection">Reflection: report nrow() after your script runs and one line of summary() you checked. Then: which suggestion was most wrong, and how did you know?</label>
       <textarea id="reflection" rows="4"></textarea>
       <div class="dmb-access-row" style="margin-top:14px">
         <button class="dmb-btn" id="export" type="button">Download my submission</button>
       </div>
+      <p id="exportErr" class="dmb-error" role="alert"></p>
       <p class="dmb-status">Upload the file to Canvas exactly as downloaded. Editing it is an academic integrity violation.</p>
     </section>
 
