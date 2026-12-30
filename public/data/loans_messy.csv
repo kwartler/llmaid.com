@@ -1,5 +1,5 @@
 applicant_id,application_date,age,annual_income,employment_length,home_ownership,loan_amount,loan_purpose,credit_score,months_since_delinquency,num_open_accounts,defaulted
-80015,2026-11-21,44,$134k,2 years,Mortgage,"5,000",debt_consolidation,699,72,16,N
+80015,2026-11-21,44,$134k,2 years,Mortgage,"5,000",debt_consolidation,699,72,16,1
 80012,2026-01-11,66,46700,10+ years,Rent,10000,Medical,634,9,12,Y
 80259,2026-07-15,69,$67k,n/a,Own,8000,small_business,722,19,5,0
 80024,,84,56400,1 year,own,10000,home improvment,0,,9,No
@@ -9,14 +9,14 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80132,5/16/2026,54,$39k,4 years,Own,"35,000",home improvment,663,31,6,No
 80101,2026-07-26,44,"$38,600",10+ years,Mortgage,"10,000",Credit Card,716,,9,No
 80207,2026-08-08,32,$126k,5 years,RENT,18000,Credit Card,683,21,2,1
-80122,2/23/2026,23,106100,10+ years,RENT,"7,000",credit_card,630,,3,0
+80122,2/23/2026,23,106100,10+ years,RENT,"7,000",credit_card,630,,3,Y
 80236,9/13/2026,58,$59k,5 years,Mortgage,8000,Credit Card,586,47,18,0
 80134,2026-06-25,999,$89k,5 years,mortgage,"12,000",Medical,632,50,1,0
 80083,2026-04-08,61,"33,700",10+ years,Own,"30,000",Debt consol.,641,11,9,N
 80058,4-Jul-2026,66,79700,4 years,Own,8000,debt_consolidation,650,,14,0
-80102,2026-09-06,57,"93,400",10+ years,own,"8,000",,708,22,11,0
+80102,2026-09-06,57,"93,400",10+ years,own,"8,000",,708,22,11,Y
 80240,2026-07-20,50,120700,9 years,own,12000,auto,666,58,6,0
-80125,2026-10-05,55,29600,7 years,MORTGAGE,35000,auto,776,,17,Yes
+80125,2026-10-05,55,29600,7 years,MORTGAGE,35000,auto,776,,17,FALSE
 80205,2026-08-25,64,62700,2 years,OWN,8000,Home Improvement,657,42,1,No
 80085,6-Oct-2026,32,"$37,500",3 years,Rent,10000,,752,,1,N
 80027,21-Mar-2026,56,"103,700",8 years,Mortgage,25000,Small Business,762,,2,0
@@ -31,7 +31,7 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80016,6-Aug-2026,31,137600,7 years,OWN,15000,Small Business,664,17,17,0
 80077,2026-07-23,58,"16,400",5 years,rent,"35,000",credit_card,636,,8,1
 80241,2026-08-14,45,"101,900",2 years,Mortgage,18000,other,676,,3,0
-80011,2026-09-27,38,64400,2 years,rent,2000,Medical,754,,12,1
+80011,2026-09-27,38,64400,2 years,rent,2000,Medical,754,,12,FALSE
 80179,8-Nov-2026,48,62500,5 years,MORTGAGE,35000,auto,767,,16,N
 80178,2026-03-08,52,$52k,8 years,rent,25000,Small Business,652,58,13,N
 80200,9/3/2026,17,38800,10+ years,MORTGAGE,7000,credit_card,631,,18,FALSE
@@ -39,7 +39,7 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80018,2026-01-27,60,2300000,7 years,Own,"12,000",Car,763,,3,FALSE
 80198,2026-05-04,52,97300,5 years,RENT,"20,000",Credit Card,742,3,10,0
 80060,2026-06-04,39,"70,300",1 year,rent,"$30,000",Car,695,,17,0
-80263,2026-07-11,28,$72k,4 years,Rent,35000,car,622,,17,0
+80263,2026-07-11,28,$72k,4 years,Rent,35000,car,622,,17,Yes
 80061,2026-04-03,41,"$55,800",4 years,MORTGAGE,"8,000",Small Business,658,61,6,N
 80150,2026-02-09,40,34900,5 years,Mortgage,"18,000",medical,621,,11,0
 80284,5/6/2026,40,52700,4 years,Rent,"$18,000",Small Business,720,,9,FALSE
@@ -49,7 +49,7 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80117,15-May-2026,34,"$77,100",10+ years,OWN,"12,000",credit card,693,,1,0
 80193,2026-04-07,61,53400,1 year,OWN,"5,000",car,726,50,6,No
 80191,2026-09-10,51,"$50,700",< 1 year,MORTGAGE,5000,small_business,726,76,10,FALSE
-80087,2026-04-23,72,"109,900",n/a,mortgage,3000,debt_consolidation,627,,3,0
+80087,2026-04-23,72,"109,900",n/a,mortgage,3000,debt_consolidation,627,,3,Yes
 80173,2026-07-04,36,77400,10+ years,Own,18000,Medical,678,20,3,0
 80053,2026-04-28,21,96500,3 years,MORTGAGE,"7,000",debt_consolidation,579,,11,No
 80001,9-Feb-2026,27,"$120,900",2 years,OWN,"25,000",Other,645,37,12,No
@@ -62,10 +62,10 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80043,2026-11-13,60,76700,8 years,Mortgage,25000,credit card,660,,6,0
 80141,27-Mar-2026,29,,4 years,Own,30000,medical,660,,1,0
 80067,2026-01-26,66,"$52,100",n/a,own,20000,,631,26,18,No
-80069,2026-04-20,39,"61,300",< 1 year,rent,7000,other,763,26,14,1
+80069,2026-04-20,39,"61,300",< 1 year,rent,7000,other,763,26,14,0
 80105,6/18/2026,22,$50k,5 years,MORTGAGE,"12,000",medical,637,,17,Yes
 80084,2026-11-19,65,"96,700",2 years,Mortgage,20000,debt_consolidation,789,,1,No
-80033,2026-05-15,66,"50,200",4 years,Rent,"20,000",credit_card,686,68,16,0
+80033,2026-05-15,66,"50,200",4 years,Rent,"20,000",credit_card,686,68,16,1
 80251,2026-07-20,25,$87k,10+ years,rent,"7,000",Home Improvement,714,54,3,0
 80230,2026-11-14,65,104900,3 years,Rent,"3,000",Other,688,10,15,N
 80289,26-Jun-2026,70,"63,100",n/a,mortgage,"2,000",home_improvement,707,,5,N
@@ -73,21 +73,21 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80183,11/8/2026,68,"76,500",n/a,Mortgage,12000,Medical,763,19,7,0
 80204,8-Apr-2026,70,83200,7 years,OWN,"20,000",other,666,,7,0
 80277,2026-07-10,36,"55,600",10+ years,MORTGAGE,"25,000",debt consolidation,727,76,17,0
-80147,2026-02-22,64,"$25,200",10+ years,MORTGAGE,"$20,000",Medical,562,,11,No
+80147,2026-02-22,64,"$25,200",10+ years,MORTGAGE,"$20,000",Medical,562,,11,TRUE
 80097,2026-06-27,52,51700,1 year,OWN,"35,000",credit_card,640,39,6,TRUE
 80234,6/24/2026,27,"$95,900",3 years,Own,7000,Debt consol.,612,,14,Yes
 80082,9/5/2026,63,63000,4 years,mortgage,"3,000",other,669,74,9,FALSE
-80115,2026-01-15,40,"103,700",9 years,Mortgage,"$12,000",Home Improvement,570,,2,FALSE
+80115,2026-01-15,40,"103,700",9 years,Mortgage,"$12,000",Home Improvement,570,,2,1
 80054,2026-04-10,63,77000,6 years,own,5000,medical,740,,17,0
 80110,2026-11-01,54,51900,6 years,Rent,"20,000",debt_consolidation,706,23,2,0
 80282,3/19/2026,26,$138k,10+ years,Own,8000,,685,,11,N
-80201,11/3/2026,56,37300,10+ years,own,8000,medical,641,68,3,0
+80201,11/3/2026,56,37300,10+ years,own,8000,medical,641,68,3,TRUE
 80154,2026-07-14,35,72100,3 years,MORTGAGE,"15,000",Car,642,,5,TRUE
-80218,2026-04-04,55,79600,< 1 year,mortgage,5000,Other,614,,18,0
+80218,2026-04-04,55,79600,< 1 year,mortgage,5000,Other,614,,18,Y
 80215,2026-01-26,26,125200,5 years,own,30000,Car,631,47,3,Y
 80055,2026-11-08,39,$87k,< 1 year,RENT,12000,car,677,,12,0
 80151,2026-11-21,26,"42,800",8 years,Own,7000,Small Business,728,,10,FALSE
-80099,6/15/2026,50,$82k,5 years,RENT,"18,000",credit_card,634,,8,0
+80099,6/15/2026,50,$82k,5 years,RENT,"18,000",credit_card,634,,8,TRUE
 80138,7/6/2026,40,227800,2 years,RENT,20000,Credit Card,706,13,18,FALSE
 80148,2026-01-12,47,"123,000",2 years,mortgage,30000,auto,660,46,13,N
 80133,2026-06-26,33,66300,7 years,OWN,15000,medical,694,,4,No
@@ -95,7 +95,7 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80130,2026-01-05,49,90000,4 years,Mortgage,"3,000",home improvment,632,,11,FALSE
 80206,2026-04-09,25,,1 year,Rent,25000,Debt consol.,735,,16,No
 80199,2026-08-01,66,41200,n/a,rent,"$10,000",small_business,547,,4,No
-80091,7/25/2026,54,"118,600",1 year,OWN,2000,Credit Card,672,44,15,No
+80091,7/25/2026,54,"118,600",1 year,OWN,2000,Credit Card,672,44,15,TRUE
 80202,2026-05-09,60,"67,000",4 years,mortgage,8000,small_business,709,1,7,0
 80254,2026-06-05,67,"39,400",5 years,Rent,2000,Small Business,702,75,14,N
 80005,2026-10-14,30,116200,1 year,mortgage,25000,home improvment,701,,1,No
@@ -113,15 +113,15 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80224,2026-01-18,32,41000,2 years,rent,8000,small_business,631,,17,Y
 80172,2026-03-13,43,$71k,6 years,Mortgage,25000,,751,27,5,FALSE
 80063,2/9/2026,26,80000,1 year,own,"12,000",home improvment,777,,10,N
-80092,2026-10-26,22,89600,8 years,RENT,"10,000",Credit Card,591,,12,N
+80092,2026-10-26,22,89600,8 years,RENT,"10,000",Credit Card,591,,12,Yes
 80029,3/15/2026,59,50400,5 years,Rent,"3,000",auto,801,27,13,No
-80285,2026-02-05,32,$48k,4 years,rent,15000,home improvment,779,15,11,TRUE
+80285,2026-02-05,32,$48k,4 years,rent,15000,home improvment,779,15,11,N
 80126,10/6/2026,64,"$57,800",10+ years,rent,"12,000",debt consolidation,705,,9,FALSE
 80216,11/3/2026,66,83400,8 years,rent,10000,Debt Consolidation,744,,8,0
 80107,2026-06-06,25,37500,8 years,Own,12000,Small Business,683,45,17,N
 80256,2026-04-16,48,$121k,5 years,Own,12000,medical,609,,18,FALSE
 80194,2-Feb-2026,36,"30,400",7 years,Mortgage,"25,000",medical,797,60,12,No
-80160,2026-10-03,48,"$104,700",6 years,rent,5000,car,809,,2,1
+80160,2026-10-03,48,"$104,700",6 years,rent,5000,car,809,,2,0
 80276,2026-07-27,54,63500,6 years,RENT,12000,other,668,,1,No
 80217,2026-05-12,41,151800,5 years,own,2000,Home Improvement,656,,8,FALSE
 80080,2026-10-18,40,"28,300",10+ years,Own,"$30,000",car,767,27,7,0
@@ -137,12 +137,12 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80136,2026-10-16,26,62700,7 years,OWN,18000,Small Business,824,31,17,0
 80039,4/1/2026,34,59300,3 years,RENT,3000,Car,676,25,3,N
 80079,2026-04-07,62,94200,10+ years,rent,3000,credit_card,696,,9,0
-80228,4/3/2026,39,67300,10+ years,mortgage,30000,other,680,66,12,0
+80228,4/3/2026,39,67300,10+ years,mortgage,30000,other,680,66,12,TRUE
 80014,6/13/2026,59,$97k,4 years,MORTGAGE,3000,Other,675,49,3,N
 80040,2026-06-15,41,207200,6 years,mortgage,"35,000",home improvment,654,8,10,N
 80272,16-Jul-2026,33,46300,10+ years,Rent,35000,home_improvement,647,,12,N
 80050,5/25/2026,67,"60,600",4 years,RENT,"12,000",Medical,717,18,16,1
-80209,27-May-2026,40,"$167,200",6 years,Own,25000,small_business,589,,2,N
+80209,27-May-2026,40,"$167,200",6 years,Own,25000,small_business,589,,2,Yes
 80074,2026-01-02,34,93500,9 years,own,"3,000",Credit Card,686,43,15,Y
 80145,2026-04-26,24,"70,700",1 year,OWN,15000,Credit Card,688,14,12,N
 80288,11/6/2026,70,115600,3 years,own,30000,Home Improvement,659,,7,No
@@ -155,47 +155,47 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80243,2026-01-22,62,$37k,10+ years,mortgage,15000,car,750,,1,N
 80104,10/5/2026,24,75600,1 year,Own,5000,Small Business,687,,5,No
 80249,2026-01-02,34,"95,000",3 years,mortgage,20000,other,760,18,2,FALSE
-80094,8/20/2026,54,45300,10+ years,mortgage,"2,000",,587,,17,0
+80094,8/20/2026,54,45300,10+ years,mortgage,"2,000",,587,,17,1
 80034,2026-06-14,68,69500,5 years,own,"$8,000",car,681,,9,Y
 80264,2026-09-16,66,"$31,500",1 year,Mortgage,5000,debt consolidation,643,24,6,0
 80165,2026-03-20,22,81300,1 year,OWN,"$3,000",medical,669,,14,0
 80203,6/24/2026,69,65600,n/a,rent,"2,000",Debt consol.,552,78,1,Yes
 80086,2026-10-12,35,74200,4 years,Rent,30000,Car,648,76,8,0
-80028,7/3/2026,34,83300,9 years,OWN,12000,auto,709,,14,Yes
+80028,7/3/2026,34,83300,9 years,OWN,12000,auto,709,,14,N
 80166,2026-06-05,71,84500,n/a,Own,8000,credit card,682,,15,No
-80135,2026-10-18,62,$56k,6 years,MORTGAGE,15000,small_business,559,25,1,0
+80135,2026-10-18,62,$56k,6 years,MORTGAGE,15000,small_business,559,25,1,Yes
 80158,2026-04-20,87,"52,400",10+ years,MORTGAGE,"$2,000",small_business,681,,7,No
-80171,2026-07-19,54,83500,< 1 year,rent,"20,000",,572,,6,No
+80171,2026-07-19,54,83500,< 1 year,rent,"20,000",,572,,6,Yes
 80257,2026-07-24,69,108400,3 years,OWN,5000,Other,624,,12,Y
 80075,1/15/2026,22,46600,9 years,Own,18000,auto,701,,10,FALSE
 80231,10/23/2026,69,"128,500",9 years,rent,"15,000",Credit Card,627,,10,No
 80071,2026-07-04,51,"55,900",3 years,OWN,8000,Home Improvement,827,,15,N
 80118,2026-07-28,47,67600,< 1 year,rent,"30,000",Credit Card,634,30,12,0
 80186,2026-03-06,47,58500,10+ years,rent,15000,small_business,665,,14,No
-80197,2026-03-01,29,26300,6 years,mortgage,"3,000",debt_consolidation,772,,1,Yes
+80197,2026-03-01,29,26300,6 years,mortgage,"3,000",debt_consolidation,772,,1,FALSE
 80093,2026-11-07,26,$71k,< 1 year,rent,2000,credit card,791,,5,N
-80177,5/3/2026,61,100300,8 years,rent,18000,other,692,22,4,0
+80177,5/3/2026,61,100300,8 years,rent,18000,other,692,22,4,1
 80052,2026-05-11,45,62200,10+ years,own,35000,Home Improvement,700,,7,N
 80098,2026-02-21,36,79100,1 year,Rent,"2,000",credit_card,0,,1,0
 80111,10/28/2026,47,122000,10+ years,Own,"$3,000",credit_card,7150,,16,0
-80127,2026-10-02,39,$81k,10+ years,RENT,25000,Small Business,563,53,12,0
+80127,2026-10-02,39,$81k,10+ years,RENT,25000,Small Business,563,53,12,Yes
 80004,3/16/2026,61,57600,6 years,rent,15000,home improvment,708,,18,N
 80146,2026-06-11,54,84400,7 years,RENT,"$2,000",Debt Consolidation,743,,2,0
-80223,2026-10-04,23,"$1,150,000",6 years,rent,15000,medical,645,,1,0
+80223,2026-10-04,23,"$1,150,000",6 years,rent,15000,medical,645,,1,Yes
 80149,7/14/2026,44,"43,800",4 years,Mortgage,8000,Small Business,751,53,16,No
-80176,3/8/2026,47,86800,9 years,rent,"$30,000",Car,710,,11,1
+80176,3/8/2026,47,86800,9 years,rent,"$30,000",Car,710,,11,N
 80280,8-May-2026,48,80000,6 years,OWN,"25,000",Small Business,715,73,5,N
 80238,2026-09-03,21,"$123,200",6 years,OWN,"30,000",home_improvement,705,,15,FALSE
 80019,2026-09-03,56,"43,300",2 years,MORTGAGE,8000,Credit Card,722,,12,No
 80164,2026-04-28,53,125500,2 years,Own,"7,000",Credit Card,676,,7,0
 80007,2026-04-13,50,"77,900",9 years,OWN,18000,Small Business,741,11,14,0
-80072,2026-11-15,30,"$55,700",10+ years,own,"15,000",debt consolidation,609,,3,N
+80072,2026-11-15,30,"$55,700",10+ years,own,"15,000",debt consolidation,609,,3,TRUE
 80253,2026-03-08,23,"$59,600",3 years,own,25000,auto,711,,15,0
 80090,2026-10-28,72,101100,6 years,Own,"15,000",Credit Card,634,76,13,Y
 80046,2026-11-21,67,41200,n/a,own,"18,000",medical,737,,4,0
 80278,2026-11-03,49,"46,200",4 years,mortgage,10000,Home Improvement,698,45,7,N
-80196,2026-10-16,41,44700,6 years,Own,35000,credit card,697,26,6,0
-80038,6-Mar-2026,23,167300,2 years,mortgage,"35,000",,756,67,13,Y
+80196,2026-10-16,41,44700,6 years,Own,35000,credit card,697,26,6,1
+80038,6-Mar-2026,23,167300,2 years,mortgage,"35,000",,756,67,13,FALSE
 80290,2026-07-07,44,"89,600",10+ years,mortgage,"$25,000",Other,716,,16,N
 80108,2026-06-02,30,47100,1 year,Mortgage,5000,debt_consolidation,691,1,1,No
 80156,2026-01-16,63,62700,10+ years,Mortgage,"$25,000",Credit Card,723,,2,0
@@ -212,16 +212,16 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80286,2026-09-21,67,69900,1 year,mortgage,10000,debt consolidation,694,18,15,No
 80022,16-Jun-2026,46,49900,9 years,rent,"$12,000",auto,645,63,13,Yes
 80026,2026-09-10,51,"$76,900",8 years,Own,8000,Medical,631,,14,Y
-80279,2026-11-17,57,55000,9 years,MORTGAGE,"$35,000",Credit Card,548,39,11,No
+80279,2026-11-17,57,55000,9 years,MORTGAGE,"$35,000",Credit Card,548,39,11,1
 80089,6/3/2026,87,1150000,n/a,OWN,"5,000",medical,661,67,12,0
-80175,2026-01-16,41,115600,9 years,Own,25000,Car,666,,16,0
+80175,2026-01-16,41,115600,9 years,Own,25000,Car,666,,16,Yes
 80214,2026-08-04,34,"$44,200",2 years,rent,"12,000",home improvment,767,,4,N
 80192,9-Mar-2026,58,"51,500",3 years,RENT,2000,small_business,781,,3,No
-80247,17-Nov-2026,70,"$66,500",6 years,Own,"3,000",Debt Consolidation,665,42,14,0
-80139,,44,$84k,10+ years,mortgage,"10,000",home improvment,650,2,5,N
-80255,3/3/2026,56,85300,1 year,mortgage,18000,Credit Card,643,64,18,0
-80112,9/3/2026,24,"85,300",6 years,MORTGAGE,"3,000",Other,684,,3,0
-80274,2026-01-08,59,44200,5 years,Rent,12000,Other,565,8,11,0
+80247,17-Nov-2026,70,"$66,500",6 years,Own,"3,000",Debt Consolidation,665,42,14,1
+80139,,44,$84k,10+ years,mortgage,"10,000",home improvment,650,2,5,Y
+80255,3/3/2026,56,85300,1 year,mortgage,18000,Credit Card,643,64,18,1
+80112,9/3/2026,24,"85,300",6 years,MORTGAGE,"3,000",Other,684,,3,Y
+80274,2026-01-08,59,44200,5 years,Rent,12000,Other,565,8,11,Y
 80266,11/20/2026,67,"$93,900",n/a,Mortgage,"35,000",Car,655,,17,0
 80121,2026-05-24,59,56800,4 years,MORTGAGE,10000,car,775,31,17,0
 80245,1/6/2026,35,$34k,2 years,OWN,"35,000",,745,,15,0
@@ -233,7 +233,7 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80268,2026-10-11,23,44800,4 years,OWN,20000,Credit Card,770,,7,FALSE
 80161,,62,86200,2 years,RENT,"$15,000",home_improvement,699,,5,0
 80123,2026-08-01,32,"70,000",7 years,Rent,8000,credit card,644,24,10,FALSE
-80237,2026-03-24,28,"$39,300",5 years,Rent,"2,000",Medical,751,72,14,TRUE
+80237,2026-03-24,28,"$39,300",5 years,Rent,"2,000",Medical,751,72,14,0
 80188,2026-06-10,27,$47k,2 years,mortgage,18000,car,644,55,3,N
 80262,20-Jun-2026,38,47900,7 years,own,2000,Other,746,13,17,0
 80036,10/12/2026,27,62900,7 years,OWN,7000,Medical,731,71,15,Yes
@@ -251,7 +251,7 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80269,2026-06-26,46,82400,6 years,RENT,18000,small_business,651,,18,FALSE
 80162,2026-06-27,32,38500,2 years,MORTGAGE,25000,credit card,702,,13,N
 80227,,55,"123,300",5 years,mortgage,"7,000",Debt consol.,802,,16,0
-80239,2026-04-24,53,50500,4 years,mortgage,"8,000",,610,47,6,No
+80239,2026-04-24,53,50500,4 years,mortgage,"8,000",,610,47,6,Yes
 80037,2026-05-21,70,"$81,400",n/a,Own,"$2,000",home_improvement,641,,17,Yes
 80009,2026-04-23,71,22900,n/a,OWN,"5,000",small_business,794,,15,0
 80157,2026-01-07,62,50400,10+ years,own,"$20,000",small_business,695,65,5,1
@@ -261,28 +261,28 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80182,2026-04-13,40,"58,200",6 years,MORTGAGE,25000,Other,717,,17,No
 80021,2026-06-23,32,$34k,3 years,Rent,5000,Debt Consolidation,665,6,14,0
 80219,2026-09-27,53,66600,3 years,Rent,"2,000",Home Improvement,761,6,2,N
-80131,2026-09-27,47,87600,10+ years,own,7000,Credit Card,815,77,2,1
+80131,2026-09-27,47,87600,10+ years,own,7000,Credit Card,815,77,2,0
 80128,2026-03-18,72,"83,600",3 years,own,"30,000",debt_consolidation,587,,11,No
 80260,13-Jul-2026,38,62200,9 years,Rent,"15,000",small_business,679,,3,No
 80142,3-Nov-2026,48,104100,7 years,RENT,10000,Debt Consolidation,651,,12,No
-80041,2026-06-11,999,"96,000",2 years,Rent,5000,Debt consol.,677,51,18,No
+80041,2026-06-11,999,"96,000",2 years,Rent,5000,Debt consol.,677,51,18,Y
 80202,2026-05-09,60,"67,000",4 years,mortgage,8000,small_business,709,1,7,0
 80233,10/16/2026,56,$60k,10+ years,RENT,"35,000",,658,59,14,0
 80042,2026-04-14,35,32500,4 years,RENT,"$3,000",Car,704,,14,No
 80225,2026-10-17,35,37900,4 years,own,"15,000",Debt Consolidation,729,67,5,0
 80096,2026-05-28,59,35800,< 1 year,Rent,"12,000",auto,723,,4,FALSE
-80143,2026-11-22,34,"31,400",2 years,own,10000,Small Business,626,,11,FALSE
+80143,2026-11-22,34,"31,400",2 years,own,10000,Small Business,626,,11,Y
 80022,16-Jun-2026,46,49900,9 years,rent,"$12,000",auto,645,63,13,Yes
 80159,8/4/2026,28,"80,700",7 years,Mortgage,"$15,000",Small Business,706,59,17,N
 80103,2026-04-18,34,"36,800",10+ years,mortgage,"18,000",Home Improvement,642,,16,Y
-80170,19-Feb-2026,35,"$76,000",6 years,MORTGAGE,"$10,000",Medical,575,,4,N
+80170,19-Feb-2026,35,"$76,000",6 years,MORTGAGE,"$10,000",Medical,575,,4,Yes
 80273,2026-08-27,24,65000,6 years,RENT,25000,credit card,671,69,16,No
 80006,2026-11-10,17,$54k,n/a,MORTGAGE,"20,000",other,639,46,1,Y
-80106,2026-08-09,44,58300,8 years,rent,15000,Car,743,,2,1
+80106,2026-08-09,44,58300,8 years,rent,15000,Car,743,,2,N
 80064,2026-03-18,28,"53,100",10+ years,mortgage,35000,credit_card,766,,16,N
 80129,9/1/2026,24,68200,1 year,Mortgage,5000,credit_card,723,5,3,0
 80113,2026-02-22,25,36500,9 years,MORTGAGE,2000,Medical,698,,17,N
-80144,28-Oct-2026,36,"$118,400",10+ years,RENT,20000,auto,646,64,12,N
+80144,28-Oct-2026,36,"$118,400",10+ years,RENT,20000,auto,646,64,12,1
 80116,3-Feb-2026,30,"165,100",5 years,OWN,"$18,000",credit_card,641,,17,N
 80252,2026-05-05,72,60800,n/a,Mortgage,"5,000",other,659,,17,0
 80155,2026-11-18,62,70600,9 years,rent,5000,Small Business,712,62,4,TRUE
@@ -294,4 +294,4 @@ applicant_id,application_date,age,annual_income,employment_length,home_ownership
 80078,2026-06-05,70,,n/a,own,35000,Credit Card,568,,7,No
 80167,11/5/2026,66,54100,6 years,mortgage,"35,000",medical,661,,14,No
 80070,21-Oct-2026,60,69700,< 1 year,RENT,12000,car,674,,14,0
-80174,2026-09-16,39,"81,300",6 years,RENT,2000,auto,596,,14,0
+80174,2026-09-16,39,"81,300",6 years,RENT,2000,auto,596,,14,1
