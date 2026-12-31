@@ -2,7 +2,7 @@
 
 > Profile a messy CSV in the browser, ask an AI model for data cleaning steps written in base R, accept or reject each step with a reason, and download the R script.
 
-Built by [Ted Kwartler](https://tedkwartler.com/), a data scientist, executive and Harvard Extension School instructor. Free to use in a web browser.
+Built by [Ted Kwartler](https://tedkwartler.com/), an AI executive and data scientist who teaches graduate analytics courses at Harvard Extension School and has written books on text mining and sports analytics. Free to use in a web browser.
 
 ## How it works
 - Choose a sample dataset; the browser computes a column profile.
@@ -16,4 +16,4 @@ Built by [Ted Kwartler](https://tedkwartler.com/), a data scientist, executive a
 
 ## Links
 - [App](https://llmaid.com/): the tool, with an About section and FAQ
-- [Ted Kwartler](https://tedkwartler.com/): author, data scientist and executive
+- [Ted Kwartler](https://tedkwartler.com/): author, AI executive and data scientist
