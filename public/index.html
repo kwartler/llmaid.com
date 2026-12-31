@@ -34,14 +34,14 @@
         "author": { "@id": "https://tedkwartler.com/#ted" },
         "creator": { "@id": "https://tedkwartler.com/#ted" }
       },
-      { "@type": "Person", "@id": "https://tedkwartler.com/#ted", "name": "Ted Kwartler", "url": "https://tedkwartler.com/" },
+      { "@type": "Person", "@id": "https://tedkwartler.com/#ted", "name": "Ted Kwartler", "url": "https://tedkwartler.com/", "jobTitle": "Data scientist and executive", "knowsAbout": ["Data science", "Machine learning", "Generative AI", "Text mining", "R programming", "Analytics leadership"] },
       {
         "@type": "FAQPage",
         "mainEntity": [
           { "@type": "Question", "name": "Does the AI see my whole dataset?",
             "acceptedAnswer": { "@type": "Answer", "text": "No. The file is read in your browser. Only a column profile and a few sample rows are sent to the model, which keeps private data private and keeps the request small and cheap." } },
           { "@type": "Question", "name": "Can I trust AI data cleaning suggestions?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Not blindly. Models often suggest steps that look reasonable but lose data, such as dropping every row with a missing value, or misread formats such as day and month order in dates. Each step needs a human decision and a reason." } }
+            "acceptedAnswer": { "@type": "Answer", "text": "Not blindly. A suggestion can be reasonable in general and wrong for your data, because the model cannot see how each column was collected. Treat every step as a proposal that needs a decision and a reason." } }
         ]
       }
     ]
@@ -125,10 +125,11 @@
       <p class="kicker">about</p>
       <h2>About llmaid.com</h2>
       <p>llmaid.com puts a large language model to work on one of the least glamorous and most important parts of analytics: cleaning data. It profiles a messy file in your browser, shows the model a summary of each column and a handful of rows, and asks for a list of cleaning steps written in base R. Then the analyst takes over. Every step is accepted or rejected with a reason, and only the accepted steps become the final script.</p>
-      <p>The point is judgment. Models are quick to suggest fixes, and many are right, but some quietly lose data or guess wrong about what a value means. Deciding which is which, and saying why, is the skill that makes AI assistance safe to use on real business data.</p>
+      <p>The point is judgment. Models are quick to suggest fixes, and many are right, but a cleaning step can look sensible and still change what the data means. Deciding which suggestions to keep, and saying why, is the skill that makes AI assistance safe to use on real business data.</p>
+      <p>llmaid.com is built by <a href="https://tedkwartler.com/" target="_blank" rel="noopener">Ted Kwartler</a>, a data scientist and executive who has spent more than fifteen years applying R, text mining and machine learning to business problems, and who teaches data mining and generative AI to graduate students and executives.</p>
       <h2>FAQ</h2>
       <details><summary>Does the AI see my whole dataset?</summary><p>No. The file is read in your browser. Only a column profile and a few sample rows are sent to the model, which keeps private data private and keeps the request small and cheap.</p></details>
-      <details><summary>Can I trust AI data cleaning suggestions?</summary><p>Not blindly. Models often suggest steps that look reasonable but lose data, such as dropping every row with a missing value, or misread formats such as day and month order in dates. Each step needs a human decision and a reason.</p></details>
+      <details><summary>Can I trust AI data cleaning suggestions?</summary><p>Not blindly. A suggestion can be reasonable in general and wrong for your data, because the model cannot see how each column was collected. Treat every step as a proposal that needs a decision and a reason.</p></details>
       <details><summary>Why base R?</summary><p>Base R runs anywhere R is installed with no extra packages, and it keeps every step explicit, which makes AI-written code easier to read and check.</p></details>
     </section>
   </main>
